@@ -120,6 +120,7 @@ Two distinct surfaces: the **Editor/IDE** is a VS Code fork (Open VSX, standard 
 - [nik-holo/montexia-theme](https://github.com/nik-holo/montexia-theme) - Dark theme targeting Cursor, Antigravity, and Windsurf.
 - [DavidBabel/antigravity-icons-supercharged](https://github.com/DavidBabel/antigravity-icons-supercharged) - Product icon theme for the Antigravity / VS Code family.
 - [Change Antigravity Theme Guide](https://agentpedia.codes/blog/change-antigravity-theme-guide) - Native theme and Open VSX install walkthrough.
+- [wangzhancheng9949-ship-it/antigravity-theme-studio](https://github.com/wangzhancheng9949-ship-it/antigravity-theme-studio) - Cross-platform visual theme studio for Antigravity 2.0 Desktop via zero-patch CDP CSS variable curve remapping (14 palettes, color mixer, procedural/local wallpapers, auto day/night).
 
 ## Windsurf
 

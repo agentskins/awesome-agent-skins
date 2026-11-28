@@ -118,6 +118,7 @@ VS Code fork——继承了成熟的 loader 生态。尚无专属的"Cursor 皮�
 - [nik-holo/montexia-theme](https://github.com/nik-holo/montexia-theme) - 面向 Cursor、Antigravity、Windsurf 的深色主题。
 - [DavidBabel/antigravity-icons-supercharged](https://github.com/DavidBabel/antigravity-icons-supercharged) - Antigravity / VS Code 家族的 product icon 主题。
 - [Antigravity 换主题教程](https://agentpedia.codes/blog/change-antigravity-theme-guide) - 原生主题与 Open VSX 安装攻略。
+- [wangzhancheng9949-ship-it/antigravity-theme-studio](https://github.com/wangzhancheng9949-ship-it/antigravity-theme-studio) - 面向 Antigravity 2.0 桌面端的跨平台可视化主题工坊，基于零侵入 CDP 原生 CSS 变量曲线重映射（14 套色板、自由调色器、程序化/本地壁纸、昼夜自动切换）。
 
 ## Windsurf
 
